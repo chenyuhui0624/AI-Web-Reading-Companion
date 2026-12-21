@@ -19,7 +19,7 @@
 
 ![书籍管理](docs/images/01-library.png)
 
-*书籍管理页面，使用独立测试环境中的扩展截图。*
+*书籍管理页面，使用独立测试环境中的扩展截图，底部状态为演示提示。*
 
 ![弹窗预览](docs/images/02-popup.png)
 
@@ -90,6 +90,14 @@
 - `docs/images/` 脱敏演示图
 - `docs/DEVELOPMENT_LOG.md` 开发记录
 - `releases/` 发布包预留目录
+
+## Contributions are welcome!
+
+欢迎提交 Bug、功能建议和改进意见，也欢迎 Fork 项目、开发衍生版本，通过 Pull Request 提交改进，或分享基于本项目制作的作品。
+
+所有贡献以 [MIT License](LICENSE) 为基础。项目允许个人使用、修改、二次开发和再分发，无需另行向原作者申请许可。再分发时须遵守 MIT License，保留版权和许可声明。
+
+提交前请确认没有未经授权的第三方代码、个人隐私信息或敏感凭据。详见 [贡献指南](CONTRIBUTING.md)。
 
 ## 许可证
 
