@@ -1,0 +1,38 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  color: #243039;
+  background: #f4f5f3;
+}
+* { box-sizing: border-box; }
+body { width: 360px; margin: 0; }
+main { padding: 20px; }
+.eyebrow { font-size: 11px; letter-spacing: .1em; color: #476859; font-weight: 600; }
+h1 { margin: 4px 0; font-size: 25px; letter-spacing: -.04em; }
+header p, #status { font-size: 12px; line-height: 1.6; color: #536159; }
+button { width: 100%; border: 1px solid #34634d; border-radius: 9px; padding: 10px; font: inherit; font-weight: 600; cursor: pointer; }
+#read { background: #fff; color: #315943; }
+#discuss { background: #315943; color: white; }
+button:disabled { opacity: .48; cursor: not-allowed; }
+button:focus-visible { outline: 3px solid #86ae98; outline-offset: 2px; }
+section { margin: 16px 0; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+h2 { font-size: 14px; margin: 0; }
+#count { font-size: 12px; color: #536159; }
+#preview { margin: 0; max-height: 220px; min-height: 90px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; background: #fff; border: 1px solid #d3dad4; border-radius: 9px; padding: 12px; font: inherit; font-size: 13px; line-height: 1.65; }
+#preview.empty { color: #68736c; }
+#status { margin: 10px 0 0; }
+#status.error { color: #a02d29; }
+#thoughts-title { font-size: 14px; font-weight: 600; }
+#thoughts { display: block; width: 100%; min-height: 88px; max-height: 180px; resize: vertical; overflow: auto; border: 1px solid #d3dad4; border-radius: 9px; padding: 12px; background: #fff; color: inherit; font: inherit; font-size: 13px; line-height: 1.65; }
+#thoughts:focus-visible { outline: 2px solid #86ae98; outline-offset: 2px; }
+.library-panel { padding: 12px; background: #e8eee8; border: 1px solid #d3dad4; border-radius: 10px; }
+.small, .manage-row button { width: auto; padding: 6px 9px; font-size: 12px; background: white; color: #315943; }
+#books, input { width: 100%; min-width: 0; padding: 8px; border: 1px solid #b8c7bb; border-radius: 7px; font: inherit; background: white; color: inherit; }
+.manage-row { display: flex; gap: 8px; margin-top: 8px; align-items: center; }
+#binding-status { font-size: 12px; color: #536159; margin: 8px 0 0; }
+body.manage-page { width: auto; min-width: 320px; }
+.manage-page main { max-width: 640px; margin: auto; }
+#book-list { padding: 0; list-style: none; }
+#book-list li { margin: 12px 0; padding: 14px; background: white; border: 1px solid #d3dad4; border-radius: 9px; }
+#book-list p { font-size: 13px; color: #536159; }

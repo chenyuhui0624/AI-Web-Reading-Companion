@@ -1,0 +1,23 @@
+# Personal books and reading data
+*.mobi
+*.epub
+*.pdf
+*.azw*
+*.sqlite*
+*.db
+*.log
+.env
+.env.*
+# Local files and generated packages
+.DS_Store
+Thumbs.db
+node_modules/
+*.zip
+*.crx
+
+# Secrets and local browser profiles
+*.pem
+*.key
+*.bak
+.edge-profile/
+user-data/

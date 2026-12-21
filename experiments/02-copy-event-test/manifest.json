@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "AI 网页阅读伴侣 复制事件测试",
+  "version": "0.1.0",
+  "description": "验证微信读书主动复制时的 copy 事件。",
+  "permissions": [
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "查看复制事件测试结果"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://weread.qq.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}

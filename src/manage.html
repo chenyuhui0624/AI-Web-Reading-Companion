@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 网页阅读伴侣 书籍管理</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="manage.js" defer></script>
+</head>
+<body class="manage-page">
+  <main>
+    <header><span class="eyebrow">AI 网页阅读伴侣</span><h1>书籍管理</h1>
+      <p>书名和会话绑定仅保存在本机扩展中。</p></header>
+    <form id="add-form">
+      <label for="title">添加书籍</label>
+      <div class="manage-row"><input id="title" autofocus maxlength="200" required placeholder="输入书名">
+        <button type="submit">添加书籍</button></div>
+    </form>
+    <ul id="book-list"></ul>
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "AI 网页阅读伴侣",
+  "version": "1.1.0",
+  "description": "将主动复制的阅读原文整理后带到 ChatGPT 网页讨论。",
+  "permissions": [
+    "clipboardRead",
+    "clipboardWrite",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://chatgpt.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AI 网页阅读伴侣"
+  }
+}

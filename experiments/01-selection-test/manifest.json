@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "AI 网页阅读伴侣 选文验证",
+  "version": "0.1.0",
+  "description": "验证右键菜单能否获取网页选中文字。",
+  "permissions": [
+    "contextMenus",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

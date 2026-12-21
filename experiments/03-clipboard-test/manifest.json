@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "AI 网页阅读伴侣 剪贴板测试",
+  "version": "0.1.0",
+  "description": "仅在点击按钮后读取剪贴板纯文本。",
+  "permissions": [
+    "clipboardRead"
+  ],
+  "action": {
+    "default_popup": "result.html",
+    "default_title": "AI 网页阅读伴侣 剪贴板测试"
+  }
+}
